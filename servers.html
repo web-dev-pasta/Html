@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخوادم: 2010 مقارنة باليوم</title>
+<style>
+:root{--bg:#f4f7fb;--ink:#182338;--muted:#5b6780;--accent:#2463eb;--card:#fff;--line:#dce4f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+header{background:linear-gradient(120deg,#10264d,#2463eb);color:white;padding:34px 7%; }
+header .top{font-size:13px;opacity:.85;letter-spacing:1px}
+h1{font-size:30px;margin:8px 0}
+header p{margin:0;color:#e6edff}
+main{width:min(1050px,90%);margin:32px auto 60px}
+h2{font-size:24px;margin-top:0}
+h3{margin:4px 0 8px;font-size:19px}
+p{margin:8px 0 14px}
+.timeline,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.timeline article,.cards article,.callout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 5px 18px rgba(25,45,80,.05)}
+.year{color:var(--accent);font-weight:bold;font-size:14px}
+.tag{display:inline-block;background:#eaf1ff;color:#194db8;border-radius:30px;padding:3px 12px;font-size:13px}
+.callout{margin-top:20px;border-right:4px solid var(--accent);background:#edf3ff}
+.table-wrap{overflow-x:auto;background:white;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{padding:14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eaf1ff;color:#173d88}
+tr:last-child td{border-bottom:0}
+ul{padding-right:24px}
+footer{border-top:1px solid var(--line);padding:18px 7%;color:var(--muted);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+nav a{color:var(--accent);text-decoration:none;background:white;border:1px solid var(--line);padding:7px 12px;border-radius:9px;font-size:14px}
+nav a:hover{background:#eaf1ff}
+@media(max-width:700px){header{padding:25px 5%}h1{font-size:24px}main{width:92%;margin-top:22px}.timeline,.cards{grid-template-columns:1fr}h2{font-size:21px}.timeline article,.cards article,.callout{padding:16px}}
+@media(max-width:420px){h1{font-size:21px}h2{font-size:19px}h3{font-size:17px}body{font-size:14px}nav a{font-size:12px;padding:6px 9px}}
+</style>
+</head>
+<body>
+<header><div class="top">مشروع الحوسبة والطاقة · القسم 04</div><h1>الخوادم: 2010 مقارنة باليوم</h1><p>رحلة مبسطة لفهم تطور الحوسبة وكفاءة الطاقة</p></header>
+<main><nav>
+<a href="index.html">1. الأجيال</a><a href="challenges.html">2. التحديات</a>
+<a href="datacenters.html">3. الطاقة الرقمية</a><a href="servers.html">4. الخوادم</a>
+<a href="accelerators.html">5. GPU وTPU</a></nav>
+<h2>كيف تغير الخادم خلال نحو 15 عاماً؟</h2>
+<p>الأرقام التالية نطاقات تقريبية توضيحية لخادم مؤسسي واحد، وليست مواصفات موحدة لكل الأجهزة. تختلف النتائج باختلاف المعالج، وعدد المقابس، والذاكرة، ونوع الحمل.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>المعيار</th><th>خادم نموذجي نحو 2010</th><th>خادم حديث (2024–2026)</th></tr></thead>
+<tbody>
+<tr><td>المعالجة</td><td>عادةً عشرات الأنوية أو أقل؛ أداء أقل بكثير لكل خادم</td><td>عشرات إلى مئات الأنوية في بعض المنصات، مع أداء أعلى بكثير</td></tr>
+<tr><td>العمليات في الثانية</td><td>تختلف بشدة حسب نوع البرنامج؛ لا يوجد رقم واحد صالح لكل الخوادم</td><td>قد تزيد عدة مرات إلى مراتب أكبر في أحمال متوازية، خصوصاً مع المسرّعات</td></tr>
+<tr><td>الذاكرة</td><td>غالباً عدة إلى عشرات الجيجابايت</td><td>مئات الجيجابايت شائعة في الخوادم القوية، وقد تصل إلى تيرابايتات</td></tr>
+<tr><td>الطاقة</td><td>غالباً مئات الواطات للخادم، بحسب التكوين</td><td>قد تكون مئات الواطات أو أكثر من 1 كيلوواط للخوادم عالية الأداء والمسرّعة</td></tr>
+</tbody></table></div>
+<h3>ماذا تعني المقارنة؟</h3>
+<p>الخادم الحديث ينفذ عملاً أكثر بكثير، ويحتوي عادةً على ذاكرة أكبر. لكن استهلاكه الكهربائي المطلق قد لا يكون أقل؛ فالأهم عند المقارنة هو <b>الأداء لكل واط</b> وإنجاز المهمة نفسها بالطاقة الأقل.</p>
+<div class="callout"><strong>تنبيه علمي:</strong> لا يصح إعطاء «عدد عمليات في الثانية» من دون تحديد نوع العملية أو معيار القياس، مثل SPEC CPU أو FLOPS أو عدد الطلبات في الثانية. لذلك تجنبت وضع رقم وحيد مضلل.</div>
+</main>
+<script>
+  // تمييز رابط الصفحة الحالية في القائمة
+  const currentPage = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll("nav a").forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.style.background = "#dce8ff";
+      link.style.fontWeight = "bold";
+    }
+  });
+</script>
+
+</body>
+</html>

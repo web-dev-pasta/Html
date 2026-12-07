@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تطور المعالجات والحواسيب</title>
+<style>
+:root{--bg:#f4f7fb;--ink:#182338;--muted:#5b6780;--accent:#2463eb;--card:#fff;--line:#dce4f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+header{background:linear-gradient(120deg,#10264d,#2463eb);color:white;padding:34px 7%; }
+header .top{font-size:13px;opacity:.85;letter-spacing:1px}
+h1{font-size:30px;margin:8px 0}
+header p{margin:0;color:#e6edff}
+main{width:min(1050px,90%);margin:32px auto 60px}
+h2{font-size:24px;margin-top:0}
+h3{margin:4px 0 8px;font-size:19px}
+p{margin:8px 0 14px}
+.timeline,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.timeline article,.cards article,.callout{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 5px 18px rgba(25,45,80,.05)}
+.year{color:var(--accent);font-weight:bold;font-size:14px}
+.tag{display:inline-block;background:#eaf1ff;color:#194db8;border-radius:30px;padding:3px 12px;font-size:13px}
+.callout{margin-top:20px;border-right:4px solid var(--accent);background:#edf3ff}
+.table-wrap{overflow-x:auto;background:white;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{padding:14px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eaf1ff;color:#173d88}
+tr:last-child td{border-bottom:0}
+ul{padding-right:24px}
+footer{border-top:1px solid var(--line);padding:18px 7%;color:var(--muted);font-size:13px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+nav a{color:var(--accent);text-decoration:none;background:white;border:1px solid var(--line);padding:7px 12px;border-radius:9px;font-size:14px}
+nav a:hover{background:#eaf1ff}
+@media(max-width:700px){header{padding:25px 5%}h1{font-size:24px}main{width:92%;margin-top:22px}.timeline,.cards{grid-template-columns:1fr}h2{font-size:21px}.timeline article,.cards article,.callout{padding:16px}}
+@media(max-width:420px){h1{font-size:21px}h2{font-size:19px}h3{font-size:17px}body{font-size:14px}nav a{font-size:12px;padding:6px 9px}}
+</style>
+</head>
+<body>
+<header><div class="top">مشروع الحوسبة والطاقة · القسم 01</div><h1>تطور المعالجات والحواسيب</h1><p>رحلة مبسطة لفهم تطور الحوسبة وكفاءة الطاقة</p></header>
+<main><nav>
+<a href="index.html">1. الأجيال</a><a href="challenges.html">2. التحديات</a>
+<a href="datacenters.html">3. الطاقة الرقمية</a><a href="servers.html">4. الخوادم</a>
+<a href="accelerators.html">5. GPU وTPU</a></nav>
+<h2>من الصمامات المفرغة إلى المعالجات الدقيقة</h2>
+<p>تطورت الحواسيب عبر أجيال متتابعة؛ وكل انتقال جعل تنفيذ العملية الحسابية أسرع وأصغر حجماً، وغالباً أقل استهلاكاً للطاقة لكل عملية.</p>
+<div class="timeline">
+  <article><span class="year">الأربعينيات والخمسينيات</span><h3>الصمامات المفرغة</h3><p>اعتمدت الحواسيب الأولى على صمامات إلكترونية كبيرة للتحكم في تدفق التيار. كانت بطيئة نسبياً، ضخمة، وتنتج حرارة كبيرة، لذلك احتاجت إلى طاقة مرتفعة.</p><p class="tag">طاقة عالية لكل عملية</p></article>
+  <article><span class="year">الخمسينيات والستينيات</span><h3>الترانزستور</h3><p>حلّ الترانزستور الصغير محل الصمام المفرغ في كثير من الدوائر. قلّ الحجم والحرارة واستهلاك الطاقة، وتحسنت الموثوقية والسرعة.</p><p class="tag">انخفاض واضح في الطاقة</p></article>
+  <article><span class="year">الستينيات والسبعينيات</span><h3>الدوائر المتكاملة</h3><p>جُمعت عدة ترانزستورات ومكونات في شريحة واحدة. أدى ذلك إلى تقليل المسافات بين المكونات ورفع كثافة الأداء وخفض الطاقة اللازمة للعملية.</p><p class="tag">كفاءة أعلى وكثافة أكبر</p></article>
+  <article><span class="year">من السبعينيات إلى اليوم</span><h3>المعالجات الدقيقة</h3><p>وُضعت وحدة المعالجة المركزية على شريحة واحدة. ثم زادت أعداد الأنوية والذاكرة المخبئية وتطورت تقنيات التصنيع وإدارة الطاقة، فارتفع الأداء لكل واط.</p><p class="tag">أداء أعلى لكل واط</p></article>
+</div>
+<div class="callout"><strong>الفكرة الأساسية:</strong> لا يعني ذلك أن الجهاز الحديث يستهلك دائماً طاقة أقل إجمالاً؛ فقد يستهلك النظام طاقة كلية أكبر لأنه ينفذ عمليات أكثر بكثير.</div>
+</main>
+<script>
+  // تمييز رابط الصفحة الحالية في القائمة
+  const currentPage = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll("nav a").forEach(link => {
+    if (link.getAttribute("href") === currentPage) {
+      link.style.background = "#dce8ff";
+      link.style.fontWeight = "bold";
+    }
+  });
+</script>
+
+</body>
+</html>
