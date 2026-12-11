@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <title>الطلب الرقمي والطاقة</title>
 <style>
 :root{--bg:#f4f7fb;--ink:#182338;--muted:#5b6780;--accent:#2463eb;--card:#fff;--line:#dce4f0}
@@ -28,6 +29,9 @@ th{background:#eaf1ff;color:#173d88}
 tr:last-child td{border-bottom:0}
 ul{padding-right:24px}
 footer{border-top:1px solid var(--line);padding:18px 7%;color:var(--muted);font-size:13px}
+.home-button{position:fixed;right:clamp(16px,7vw,80px);bottom:20px;z-index:20;display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;border-radius:9px;background:var(--accent);color:#fff;text-decoration:none;font-size:20px}
+.home-button:hover{background:#194db8}
+.home-button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 nav a{color:var(--accent);text-decoration:none;background:white;border:1px solid var(--line);padding:7px 12px;border-radius:9px;font-size:14px}
 nav a:hover{background:#eaf1ff}
@@ -38,7 +42,7 @@ nav a:hover{background:#eaf1ff}
 <body>
 <header><div class="top">مشروع الحوسبة والطاقة · القسم 03</div><h1>الطلب الرقمي والطاقة</h1><p>رحلة مبسطة لفهم تطور الحوسبة وكفاءة الطاقة</p></header>
 <main><nav>
-<a href="index.html">1. الأجيال</a><a href="challenges.html">2. التحديات</a>
+<a href="generations.html">1. الأجيال</a><a href="challenges.html">2. التحديات</a>
 <a href="datacenters.html">3. الطاقة الرقمية</a><a href="servers.html">4. الخوادم</a>
 <a href="accelerators.html">5. GPU وTPU</a></nav>
 <h2>لماذا يزداد استهلاك مراكز البيانات؟</h2>
@@ -52,6 +56,7 @@ nav a:hover{background:#eaf1ff}
 <p>الزيادة في الطلب الرقمي عامل مهم في نمو استهلاك الكهرباء لمراكز البيانات، والذكاء الاصطناعي من أسرع مصادر النمو الحديثة. لكن لا يمكن إرجاع الزيادة إليه وحده؛ فالكفاءة الأفضل في الأجهزة، وتحسين استخدام الخوادم، ومصادر الكهرباء، ومواقع المراكز تؤثر أيضاً في الإجمالي.</p>
 <div class="callout"><strong>معلومة مرجعية:</strong> قدّرت وكالة الطاقة الدولية أن مراكز البيانات استهلكت نحو 416 تيراواط ساعة في 2024، أي قرابة 1.5% من كهرباء العالم، وتتوقع أن يصل الاستهلاك إلى نحو 945 تيراواط ساعة بحلول 2030 في السيناريو الأساسي. هذه تقديرات عالمية وليست رقماً ثابتاً لكل دولة.</div>
 </main>
+<footer><a class="home-button" href="index.html" aria-label="العودة إلى الصفحة الرئيسية" title="العودة إلى الصفحة الرئيسية"><i class="fa-solid fa-house" aria-hidden="true"></i></a></footer>
 <script>
   // تمييز رابط الصفحة الحالية في القائمة
   const currentPage = location.pathname.split("/").pop() || "index.html";
